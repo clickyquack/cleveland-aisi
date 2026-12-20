@@ -12,5 +12,4 @@ In the meantime, you can:
   - [ControlAI: Learn to brief lawmakers](https://act.controlai.org/training)
   - [AI safety grassroots work needs funding and volunteers](https://docs.google.com/document/d/1LqaWCbiJnekKmgJCeSkI3ZYP1d0OXK8ArhRWqbsOv1g/edit) - Overview of AI safety grassroots groups
   - [BlueDot Impact](https://bluedot.org/) - Free AI safety courses
-  - [80000hours.org/ai](https://80000hours.org/ai/) - AI safety career guide
   - [AISafety.com](https://aisafety.com/) - A more comprehensive AI safety resource collection
